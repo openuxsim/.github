@@ -28,7 +28,7 @@ It is not a load test: each persona is one careful visitor, not thousands of req
 | --- | --- | --- |
 | [agent-worker-service](https://github.com/openuxsim/agent-worker-service) | Python and Playwright. Browses a site as a persona and writes the run report. | Works from the command line |
 | [client](https://github.com/openuxsim/client) | React, TypeScript and Material UI dashboard: projects, runs, personas and reports. | Being built, on sample data |
-| [run-orchestrator-service](https://github.com/openuxsim/run-orchestrator-service) | Python and FastAPI. Takes runs from the dashboard and will run the agent worker for each persona. | Takes in and lists runs |
+| [run-orchestrator-service](https://github.com/openuxsim/run-orchestrator-service) | Python and FastAPI. Takes runs from the dashboard and runs the agent worker for each persona. | Runs them, one at a time |
 
 Planned: live progress of a run, a report service that stores reports so runs can be compared, and sign-in.
 
