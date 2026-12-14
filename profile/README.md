@@ -2,7 +2,7 @@
 
 **Synthetic users that test your website.**
 
-OpenUXSim sends AI personas to your site. Each has their own background, patience, comfort with technology,
+OpenUXSim is an open-source tool that sends AI personas to your site. Each has their own background, patience, comfort with technology,
 device and visual taste. They use the site in a real browser the way that person would, get frustrated where
 a real visitor would, and tell you what was hard, what was slow and how it looked to them.
 
@@ -40,3 +40,8 @@ vision model, Qwen3-VL 4B, on your own computer through Ollama.
 Early development. Today the agent runs one persona at a time from the command line, with hand-written
 personas. Being built: personas generated for an audience, several personas per run, the combined report,
 and the dashboard that ties it together.
+
+## License
+
+[MIT](https://github.com/openuxsim/.github/blob/main/LICENSE): free to use, change and share, as long as the
+copyright and permission notice stays with the code. Each repository carries its own copy.
