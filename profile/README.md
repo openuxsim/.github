@@ -17,7 +17,9 @@ It is not a load test: each persona is one careful visitor, not thousands of req
 3. **What a screenshot can't show is measured:** how long each page took, what moved on screen, and whether
    the site follows dark mode.
 4. **Each persona reports back:** a first impression of the look, a check for generic AI-template design,
-   how frustrated they were at each step, and a final review of ease, speed and simplicity.
+   how frustrated they were at each step, and a final review of ease, speed and simplicity. Whatever
+   they say the site lacks is checked against what was on their screen, so the report keeps the site's
+   problems apart from the model's own mistakes.
 5. **You get one report for the whole panel**, and can compare runs as the site changes.
 
 ## Repositories
